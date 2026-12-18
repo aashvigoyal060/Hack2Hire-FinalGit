@@ -17,7 +17,7 @@ export function AppHeader() {
             <Bot className="w-5 h-5 text-primary-foreground" />
           </div>
           <div>
-            <span className="font-display font-bold text-lg leading-none">Hack2Hire</span>
+            <span className="font-display font-bold text-lg leading-none">PU Digital Hackathon 2.0</span>
             <span className="hidden sm:flex items-center gap-1 text-[10px] text-muted-foreground uppercase tracking-widest">
               <Sparkles className="w-3 h-3" /> AI Interview Coach
             </span>

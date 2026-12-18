@@ -1,6 +1,6 @@
-# Hack2Hire Backend
+# PU Digital Hackathon 2.0 Backend
 
-Express API for the Hack2Hire AI interview platform. Deploy on [Railway](https://railway.app).
+Express API for the PU Digital Hackathon 2.0 AI interview platform. Deploy on [Railway](https://railway.app).
 
 ## Railway setup
 
