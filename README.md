@@ -1,4 +1,4 @@
-# Hack2Hire — AI Interview Coach
+# PU Digital Hackathon 2.0 — AI Interview Coach
 
 Practice technical interviews with an AI interviewer that reads your **resume** and **job description**, asks adaptive questions, scores answers in real time, and generates a readiness report.
 
