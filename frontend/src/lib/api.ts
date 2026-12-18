@@ -1,5 +1,5 @@
 /** Public Railway API — same as config/backend-url.txt */
-const RAILWAY_API_BASE = "https://hack2hire-backend-production.up.railway.app";
+const RAILWAY_API_BASE = "https://legalintel-ai-production.up.railway.app";
 
 /**
  * API base URL:
